@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+  <defs>
+    <style>
+      .bg { fill: #f7faf7; }
+      .surface { fill: #ffffff; stroke: #cbd8d2; stroke-width: 2; }
+      .soft { fill: #eef6f2; }
+      .blue { fill: #edf7ff; }
+      .primary { fill: #0f766e; }
+      .primary-dark { fill: #084c43; }
+      .primary-soft { fill: #dff2ed; stroke: #0f766e; stroke-width: 3; }
+      .ink { fill: #14312d; font-family: "Microsoft YaHei", "Noto Sans SC", Arial, sans-serif; }
+      .muted { fill: #51615d; font-family: "Microsoft YaHei", "Noto Sans SC", Arial, sans-serif; }
+      .white { fill: #ffffff; font-family: "Microsoft YaHei", "Noto Sans SC", Arial, sans-serif; }
+      .label { font-size: 18px; font-weight: 800; letter-spacing: 1px; }
+      .title { font-size: 74px; font-weight: 900; }
+      .h1 { font-size: 34px; font-weight: 900; }
+      .body { font-size: 25px; font-weight: 500; }
+      .button { font-size: 25px; font-weight: 900; }
+      .small { font-size: 20px; font-weight: 700; }
+    </style>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#14312d" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect class="bg" width="1440" height="960"/>
+
+  <text x="88" y="78" class="ink h1">Kith &amp; Kin</text>
+  <text x="88" y="115" class="muted small">一对一实时陪译</text>
+  <rect x="1048" y="56" width="128" height="54" rx="8" class="primary-soft"/>
+  <text x="1078" y="91" class="primary-dark small">English</text>
+  <rect x="1192" y="56" width="66" height="54" rx="8" class="surface"/>
+  <text x="1210" y="91" class="ink small">A+</text>
+  <rect x="1270" y="56" width="66" height="54" rx="8" class="surface"/>
+  <text x="1292" y="91" class="ink small">A</text>
+
+  <text x="88" y="250" class="primary-dark label">登录后开始</text>
+  <text x="88" y="345" class="ink title">先了解背景，</text>
+  <text x="88" y="430" class="ink title">再把话说清楚。</text>
+  <text x="88" y="510" class="muted body">AI 会先整理情境，提供“直接、礼貌、详细”三种说法；</text>
+  <text x="88" y="548" class="muted body">使用者确认后才翻译，避免误会与过度自动化。</text>
+
+  <rect x="88" y="605" width="330" height="72" rx="8" class="primary" filter="url(#shadow)"/>
+  <circle cx="135" cy="641" r="23" fill="#ffffff"/>
+  <text x="124" y="650" class="primary-dark button">G</text>
+  <text x="176" y="650" class="white button">使用 Google 登录</text>
+  <text x="88" y="730" class="muted small">支持医疗、银行、政府服务、超市、邻里沟通。</text>
+
+  <rect x="880" y="155" width="430" height="650" rx="28" class="surface" filter="url(#shadow)"/>
+  <rect x="910" y="190" width="370" height="60" rx="8" class="soft"/>
+  <circle cx="937" cy="220" r="8" fill="#1a9b70"/>
+  <text x="958" y="229" class="ink small">AI 正在守护语意</text>
+
+  <rect x="910" y="288" width="370" height="96" rx="8" class="blue"/>
+  <text x="932" y="333" class="ink small">我想问医生，这个药</text>
+  <text x="932" y="363" class="ink small">是不是饭后吃？</text>
+
+  <rect x="910" y="414" width="370" height="48" rx="8" class="surface"/>
+  <text x="1032" y="445" class="ink small">直接说法</text>
+  <rect x="910" y="475" width="370" height="48" rx="8" class="primary-soft"/>
+  <text x="1032" y="506" class="primary-dark small">礼貌说法</text>
+  <rect x="910" y="536" width="370" height="48" rx="8" class="surface"/>
+  <text x="1032" y="567" class="ink small">详细说法</text>
+
+  <rect x="910" y="622" width="370" height="95" rx="8" class="soft"/>
+  <text x="932" y="661" class="ink small">请问您是指这种药</text>
+  <text x="932" y="692" class="ink small">需要饭后服用吗？</text>
+
+  <rect x="910" y="745" width="370" height="92" rx="8" class="primary-dark"/>
+  <text x="932" y="783" class="white small">Could you please confirm</text>
+  <text x="932" y="814" class="white small">whether this medicine...</text>
+</svg>

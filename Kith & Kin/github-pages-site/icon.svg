@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="104" fill="#0f766e"/>
+  <circle cx="256" cy="190" r="82" fill="#dff2ed"/>
+  <path fill="#ffffff" d="M120 410c16-88 68-138 136-138s120 50 136 138H120z"/>
+  <path fill="#084c43" d="M185 181c0-44 32-76 71-76s71 32 71 76c0 42-30 74-71 74s-71-32-71-74z"/>
+  <path fill="#dff2ed" d="M176 376h160c-18-43-46-64-80-64s-62 21-80 64z"/>
+  <text x="256" y="462" fill="#ffffff" font-family="Arial, sans-serif" font-size="54" font-weight="800" text-anchor="middle">K&amp;K</text>
+</svg>

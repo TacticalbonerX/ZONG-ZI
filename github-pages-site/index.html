@@ -7,7 +7,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Kith & Kin" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <title>Kith & Kin 陪译原型</title>
+    <title>Kith & Kin 药房陪译 Agent</title>
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./icon.svg" />
@@ -18,7 +18,7 @@
       <header class="topbar">
         <div>
           <p class="eyebrow">Kith & Kin</p>
-          <h1 data-i18n="appTitle">一对一实时陪译</h1>
+          <h1 data-i18n="appTitle">药房陪译 Agent</h1>
         </div>
         <div class="top-actions">
           <button class="language-toggle" type="button" id="languageToggle" aria-label="Switch to English">English</button>
@@ -31,36 +31,38 @@
 
       <section class="screen screen-login" aria-labelledby="login-title">
         <div class="login-copy">
-          <p class="step-label" data-i18n="loginStep">登录后开始</p>
-          <h2 id="login-title" data-i18n="loginTitle">先了解背景，再把话说清楚。</h2>
+          <p class="step-label" data-i18n="loginStep">Google 登录后开始</p>
+          <h2 id="login-title" data-i18n="loginTitle">在药房里，不只翻译，也帮你确认风险。</h2>
           <p class="lead" data-i18n="loginLead">
-            AI 会先整理情境，提供“直接、礼貌、详细”三种说法；使用者确认后才翻译，避免误会与过度自动化。
+            Kith & Kin 会结合个人背景、药物风险和隐私规则，把复杂英文变成可以直接点选的确认卡。
           </p>
           <button class="google-btn" type="button" data-go="setup">
             <span class="google-mark">G</span>
             <span data-i18n="googleLogin">使用 Google 登录</span>
           </button>
-          <p class="support-note" data-i18n="supportNote">支持医疗、银行、政府服务、超市、邻里沟通等常见照护场景。</p>
+          <button class="secondary install-btn" type="button" id="installAppBtn" data-i18n="installAppButton">安装成 App</button>
+          <p class="support-note" data-i18n="supportNote">Demo 聚焦澳洲社区药房：翻译、风险提醒、隐私拦截、家属摘要一次跑通。</p>
         </div>
 
-        <div class="phone-frame" data-i18n-aria="previewAria" aria-label="主画面预览">
+        <div class="phone-frame" data-i18n-aria="previewAria" aria-label="药房 Agent 预览">
           <div class="mini-status">
             <span></span>
-            <strong data-i18n="miniStatus">AI 正在守护语意</strong>
+            <strong data-i18n="miniStatus">KK 正在检查记忆与药物风险</strong>
           </div>
           <div class="mini-message elder" data-i18n="miniSource">
-            我想问医生，这个药是不是饭后吃？
+            Pharmacist: This cold and flu medicine may help with congestion.
           </div>
+          <div class="mini-memory" data-i18n="miniMemory">记忆：有高血压，正在吃降压药。</div>
           <div class="mini-options">
-            <button data-i18n="toneDirect">直接说法</button>
-            <button class="selected" data-i18n="tonePolite">礼貌说法</button>
-            <button data-i18n="toneDetail">详细说法</button>
+            <button data-i18n="toneDirect">主推荐</button>
+            <button class="selected" data-i18n="tonePolite">确认成分</button>
+            <button data-i18n="toneDetail">先不购买</button>
           </div>
           <div class="mini-message ai" data-i18n="miniAi">
-            请问您是指这种药需要饭后服用吗？我会帮您用较礼貌的方式询问医生。
+            这类感冒药可能含鼻塞成分，请先让药剂师确认是否适合高血压人群。
           </div>
-          <div class="mini-translation">
-            Could you please confirm whether this medicine should be taken after meals?
+          <div class="mini-translation" data-i18n="miniTranslation">
+            I have high blood pressure. Could you confirm if this medicine is suitable for me?
           </div>
         </div>
       </section>
@@ -68,7 +70,7 @@
       <section class="screen screen-setup" aria-labelledby="setup-title">
         <div class="setup-head">
           <p class="step-label" data-i18n="setupStep">第 1 步：背景设置</p>
-          <h2 id="setup-title" data-i18n="setupTitle">让 AI 知道今天要陪谁、在哪个情境翻译。</h2>
+          <h2 id="setup-title" data-i18n="setupTitle">先输入姓名/称谓和关键背景，KK 才知道该提醒什么。</h2>
         </div>
 
         <form class="setup-grid">
@@ -95,50 +97,61 @@
           <label>
             <span data-i18n="sceneLabel">今天情境</span>
             <select>
+              <option data-i18n="scenePharmacy">社区药房</option>
               <option data-i18n="sceneMedical">医疗门诊</option>
               <option data-i18n="sceneBank">银行业务</option>
               <option data-i18n="sceneGov">政府服务</option>
               <option data-i18n="sceneMarket">超市购物</option>
-              <option data-i18n="sceneNeighbor">邻里沟通</option>
             </select>
           </label>
           <label class="wide">
             <span data-i18n="backgroundLabel">重要背景</span>
-            <textarea rows="4" data-i18n-value="backgroundValue">血压偏高，容易听不清楚，请用短句并先确认意思。</textarea>
+            <textarea rows="4" data-i18n-value="backgroundValue">有高血压，正在吃降压药。听英文药名容易紧张，请用短句确认意思。</textarea>
           </label>
           <label class="wide">
             <span data-i18n="privateLabel">不要记录的内容</span>
-            <textarea rows="3" data-i18n-value="privateValue">身份证号、完整地址、银行账号、诊断细节。</textarea>
+            <textarea rows="3" data-i18n-value="privateValue">信用卡号、护照号、完整地址、银行账号、详细诊断。</textarea>
           </label>
         </form>
 
         <div class="setup-footer">
           <button class="secondary" type="button" data-go="login" data-i18n="backButton">返回</button>
-          <button class="primary" type="button" data-go="conversation" data-i18n="startButton">开始一对一陪译</button>
+          <button class="primary" type="button" data-go="conversation" data-i18n="startButton">开始药房陪译 Demo</button>
         </div>
       </section>
 
       <section class="screen screen-conversation" aria-labelledby="conversation-title">
         <div class="conversation-head">
           <div>
-            <p class="step-label" data-i18n="conversationStep">实时一对一</p>
-            <h2 id="conversation-title">林女士 ↔ Dr. Smith</h2>
+            <p class="step-label" data-i18n="conversationStep">药房英雄场景</p>
+            <h2 id="conversation-title">林女士 ↔ Pharmacist</h2>
           </div>
           <div class="session-tools">
-            <button class="secondary compact setup-jump" type="button" data-go="setup" data-i18n="editSetupButton">重新输入名字/背景</button>
+            <button class="secondary compact setup-jump" type="button" data-go="setup" data-i18n="editSetupButton">重新输入姓名/背景</button>
             <button class="secondary compact" type="button" data-i18n="keepSessionButton">只保留本次</button>
-            <button class="danger compact" type="button" data-i18n="stopButton">紧急停止</button>
+            <button class="danger compact" type="button" data-demo="privacy" data-i18n="stopButton">隐私拦截</button>
           </div>
         </div>
 
         <div class="conversation-layout">
-          <aside class="context-panel" data-i18n-aria="guardAria" aria-label="AI 看护设置">
-            <h3 data-i18n="guardTitle">AI 看护模式</h3>
+          <aside class="context-panel" data-i18n-aria="guardAria" aria-label="KK 已知背景">
+            <h3 data-i18n="guardTitle">KK 已知背景</h3>
+            <div class="profile-card">
+              <span class="avatar" id="elderAvatar">林</span>
+              <div>
+                <strong id="profileName">林女士</strong>
+                <p data-i18n="profileRole">今天在社区药房独自买药</p>
+              </div>
+            </div>
+            <div class="memory-tags">
+              <span data-i18n="memoryTagPressure">高血压</span>
+              <span data-i18n="memoryTagMedicine">正在吃降压药</span>
+              <span data-i18n="memoryTagHearing">英文药名容易听不清</span>
+            </div>
             <ul>
-              <li data-i18n="guardConfirm">翻译前先确认意思</li>
-              <li data-i18n="guardPrivacy">避免保存敏感资料</li>
-              <li data-i18n="guardSlow">输出短句、慢速朗读</li>
-              <li data-i18n="guardUnclear">检测不确定时提醒使用者</li>
+              <li data-i18n="guardConfirm">先显示忠实翻译，不替用户直接决定</li>
+              <li data-i18n="guardPrivacy">遇到信用卡/护照/地址会拦截</li>
+              <li data-i18n="guardDrug">药物风险只提示“请药剂师确认”</li>
             </ul>
             <div class="language-row">
               <span data-i18n="languageChinese">中文</span>
@@ -147,67 +160,77 @@
             </div>
           </aside>
 
-          <section class="dialogue-panel" data-i18n-aria="dialogueAria" aria-label="实时对话">
-            <div class="speaker-line elder-line">
-              <span class="avatar" id="elderAvatar">林</span>
+          <section class="dialogue-panel" data-i18n-aria="dialogueAria" aria-label="药房实时对话">
+            <div class="speaker-line pharmacist-line">
+              <span class="avatar pharmacist-avatar">Rx</span>
               <div>
-                <p class="speaker-name" id="elderSpeakerName">林女士刚刚说</p>
-                <p class="speech-text" id="sourceText">我想问医生，这个药是不是饭后吃？</p>
+                <p class="speaker-name" data-i18n="pharmacistSpeaker">药剂师刚刚说</p>
+                <p class="speech-text" id="sourceText">This cold and flu medicine may help with congestion.</p>
               </div>
             </div>
 
+            <div class="agent-alert" id="riskBanner" aria-live="polite">
+              KK 读取记忆：林女士有高血压。建议先问药剂师确认这个感冒药是否会影响血压。
+            </div>
+
             <div class="choice-block">
-              <p class="choice-title" data-i18n="choiceTitle">AI 建议三种说法，请选一个</p>
+              <p class="choice-title" data-i18n="choiceTitle">KK 生成确认卡，请点选后再朗读</p>
               <div class="choice-grid">
-                <button class="choice-card" type="button" data-tone="direct">
-                  <strong>直接说法</strong>
-                  <span>这个药饭后吃吗？</span>
+                <button class="choice-card selected" type="button" data-tone="direct">
+                  <strong>主推荐</strong>
+                  <span>我有高血压，这个感冒药适合我吗？</span>
                 </button>
-                <button class="choice-card selected" type="button" data-tone="polite">
-                  <strong>礼貌说法</strong>
-                  <span>可以请您确认这个药是否饭后服用吗？</span>
+                <button class="choice-card" type="button" data-tone="polite">
+                  <strong>确认成分</strong>
+                  <span>这个药里面是否含有鼻塞成分？会影响血压吗？</span>
                 </button>
                 <button class="choice-card" type="button" data-tone="detail">
-                  <strong>详细说法</strong>
-                  <span>她想确认药物服用时间，尤其是否需要饭后服用。</span>
+                  <strong>先不购买</strong>
+                  <span>我想先确认副作用，再决定是否购买。</span>
                 </button>
               </div>
             </div>
 
             <div class="translation-output" aria-live="polite">
-              <p class="speaker-name" data-i18n="readToOther">将朗读给对方</p>
-              <p id="translationText">Could you please confirm whether this medicine should be taken after meals?</p>
-              <span id="choiceStatus">已选：礼貌说法</span>
+              <p class="speaker-name" data-i18n="readToOther">将朗读给药剂师</p>
+              <p id="translationText">I have high blood pressure. Could you confirm if this medicine is suitable for me?</p>
+              <span id="choiceStatus">已选：主推荐</span>
+            </div>
+
+            <div class="demo-controls" aria-label="Demo controls">
+              <button class="secondary compact" type="button" data-demo="medicine" data-i18n="demoMedicine">药物风险 Demo</button>
+              <button class="secondary compact" type="button" data-demo="privacy" data-i18n="demoPrivacy">隐私拦截 Demo</button>
+              <button class="secondary compact" type="button" data-demo="reminder" data-i18n="demoReminder">下次提醒 Demo</button>
             </div>
 
             <div class="talk-controls">
               <button class="record-btn" type="button" id="recordBtn">
                 <span class="record-dot"></span>
-                <span class="record-label" id="recordLabel" data-i18n="recordIdle">按住说话</span>
+                <span class="record-label" id="recordLabel" data-i18n="recordIdle">模拟听到一句英文</span>
               </button>
-              <button class="primary" type="button" id="playBtn" data-i18n="playButton">朗读翻译</button>
+              <button class="primary" type="button" id="playBtn" data-i18n="playButton">朗读所选卡片</button>
             </div>
           </section>
 
-          <aside class="transcript-panel" data-i18n-aria="transcriptAria" aria-label="对话记录">
+          <aside class="transcript-panel" data-i18n-aria="transcriptAria" aria-label="Agent 运行记录">
             <div class="transcript-head">
-              <h3 data-i18n="transcriptTitle">本次记录</h3>
-              <button class="link-btn" type="button" data-i18n="exportSummary">导出摘要</button>
+              <h3 data-i18n="transcriptTitle">Agent 运行记录</h3>
+              <button class="link-btn" type="button" data-i18n="exportSummary">家属摘要</button>
             </div>
-            <ol>
-              <li>
-                <strong id="transcriptElderName">林女士</strong>
-                <span data-i18n="transcriptElderText">想确认药物服用时间。</span>
-              </li>
-              <li>
-                <strong data-i18n="transcriptAi">AI 确认</strong>
-                <span data-i18n="transcriptAiText">选择礼貌说法后翻译。</span>
-              </li>
-              <li>
-                <strong>Dr. Smith</strong>
-                <span data-i18n="transcriptDoctorText">等待回复中。</span>
-              </li>
+            <ol id="transcriptList" class="transcript-list">
+              <li><strong>Memory.search</strong><span>找到高血压和降压药背景。</span></li>
+              <li><strong>drug.query</strong><span>识别 cold and flu / congestion 可能需要确认。</span></li>
+              <li><strong>Guardian</strong><span>未发现敏感资料，允许生成确认卡。</span></li>
             </ol>
+
+            <div class="trace-card">
+              <h3 data-i18n="traceTitle">工具调用 Trace</h3>
+              <div id="traceList" class="trace-list"></div>
+            </div>
+
+            <div class="family-summary" id="familySummary">
+              给家属：林女士今天在药房咨询感冒药。KK 提醒先确认是否适合高血压人群，未保存敏感资料。
+            </div>
           </aside>
         </div>
 

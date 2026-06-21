@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980">
+  <defs>
+    <style>
+      .bg { fill: #f7faf7; }
+      .surface { fill: #ffffff; stroke: #cbd8d2; stroke-width: 2; }
+      .soft { fill: #fbfdfb; stroke: #cbd8d2; stroke-width: 2; }
+      .blue { fill: #edf7ff; }
+      .green { fill: #eef6f2; }
+      .primary { fill: #0f766e; }
+      .primary-dark { fill: #084c43; }
+      .primary-soft { fill: #dff2ed; stroke: #0f766e; stroke-width: 3; }
+      .danger-soft { fill: #fde8e5; stroke: #f3b6ad; stroke-width: 2; }
+      .ink { fill: #14312d; font-family: "Microsoft YaHei", "Noto Sans SC", Arial, sans-serif; }
+      .muted { fill: #51615d; font-family: "Microsoft YaHei", "Noto Sans SC", Arial, sans-serif; }
+      .white { fill: #ffffff; font-family: "Microsoft YaHei", "Noto Sans SC", Arial, sans-serif; }
+      .danger { fill: #b42318; font-family: "Microsoft YaHei", "Noto Sans SC", Arial, sans-serif; }
+      .label { font-size: 18px; font-weight: 800; letter-spacing: 1px; }
+      .title { font-size: 44px; font-weight: 900; }
+      .h3 { font-size: 26px; font-weight: 900; }
+      .body { font-size: 22px; font-weight: 700; }
+      .small { font-size: 18px; font-weight: 700; }
+      .big { font-size: 32px; font-weight: 900; }
+    </style>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#14312d" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect class="bg" width="1440" height="980"/>
+  <text x="80" y="80" class="ink h3">Kith &amp; Kin</text>
+  <text x="80" y="112" class="muted small">一对一实时陪译</text>
+  <rect x="1090" y="50" width="128" height="54" rx="8" class="primary-soft"/>
+  <text x="1120" y="85" class="primary-dark small">English</text>
+  <rect x="1232" y="50" width="66" height="54" rx="8" class="surface"/>
+  <text x="1250" y="85" class="ink small">A+</text>
+  <rect x="1310" y="50" width="66" height="54" rx="8" class="surface"/>
+  <text x="1332" y="85" class="ink small">A</text>
+
+  <rect x="80" y="145" width="1280" height="760" rx="8" class="surface" filter="url(#shadow)"/>
+  <text x="125" y="210" class="primary-dark label">实时一对一</text>
+  <text x="125" y="270" class="ink title">林女士 ↔ Dr. Smith</text>
+  <rect x="1030" y="190" width="160" height="52" rx="8" class="surface"/>
+  <text x="1052" y="224" class="ink small">只保留本次</text>
+  <rect x="1205" y="190" width="120" height="52" rx="8" class="danger-soft"/>
+  <text x="1228" y="224" class="danger small">紧急停止</text>
+
+  <rect x="125" y="320" width="245" height="520" rx="8" class="soft"/>
+  <text x="150" y="366" class="ink h3">AI 辅助模式</text>
+  <circle cx="155" cy="414" r="5" class="primary"/><text x="175" y="422" class="ink small">翻译前先确认意思</text>
+  <circle cx="155" cy="464" r="5" class="primary"/><text x="175" y="472" class="ink small">避免保存敏感资料</text>
+  <circle cx="155" cy="514" r="5" class="primary"/><text x="175" y="522" class="ink small">输出短句、慢速朗读</text>
+  <circle cx="155" cy="564" r="5" class="primary"/><text x="175" y="572" class="ink small">不确定时提醒使用者</text>
+  <rect x="150" y="665" width="80" height="48" rx="8" class="surface"/>
+  <text x="171" y="696" class="ink small">中文</text>
+  <rect x="240" y="665" width="50" height="48" rx="8" class="green"/>
+  <text x="253" y="696" class="ink small">⇄</text>
+  <rect x="300" y="665" width="80" height="48" rx="8" class="surface"/>
+  <text x="310" y="696" class="ink small">English</text>
+
+  <rect x="395" y="320" width="620" height="520" rx="8" class="soft"/>
+  <rect x="420" y="350" width="570" height="100" rx="8" class="blue"/>
+  <circle cx="462" cy="400" r="28" class="primary"/>
+  <text x="450" y="410" class="white h3">林</text>
+  <text x="510" y="386" class="muted small">林女士刚刚说</text>
+  <text x="510" y="426" class="ink big">我想问医生，这个药是不是饭后吃？</text>
+
+  <rect x="420" y="480" width="570" height="165" rx="8" class="surface"/>
+  <text x="445" y="520" class="ink body">AI 建议三种说法，请选一个</text>
+  <rect x="445" y="545" width="160" height="78" rx="8" class="surface"/>
+  <text x="468" y="577" class="ink small">直接说法</text>
+  <text x="468" y="604" class="muted small">饭后吃吗？</text>
+  <rect x="620" y="545" width="160" height="78" rx="8" class="primary-soft"/>
+  <text x="643" y="577" class="primary-dark small">礼貌说法</text>
+  <text x="643" y="604" class="muted small">请确认服用</text>
+  <rect x="795" y="545" width="170" height="78" rx="8" class="surface"/>
+  <text x="818" y="577" class="ink small">详细说法</text>
+  <text x="818" y="604" class="muted small">说明完整背景</text>
+
+  <rect x="420" y="670" width="570" height="105" rx="8" class="primary-dark"/>
+  <text x="445" y="704" class="white small">将朗读给对方</text>
+  <text x="445" y="745" class="white body">Could you please confirm whether this medicine should be taken after meals?</text>
+
+  <rect x="420" y="795" width="355" height="70" rx="8" class="green"/>
+  <circle cx="463" cy="830" r="10" fill="#b42318"/>
+  <text x="490" y="839" class="ink h3">按住说话</text>
+  <rect x="790" y="795" width="200" height="70" rx="8" class="primary"/>
+  <text x="837" y="839" class="white h3">朗读翻译</text>
+
+  <rect x="1040" y="320" width="285" height="520" rx="8" class="soft"/>
+  <text x="1065" y="366" class="ink h3">本次记录</text>
+  <text x="1230" y="366" class="primary-dark small">导出摘要</text>
+  <text x="1065" y="430" class="ink body">1. 林女士</text>
+  <text x="1092" y="462" class="muted small">想确认药物服用时间。</text>
+  <text x="1065" y="525" class="ink body">2. AI 确认</text>
+  <text x="1092" y="557" class="muted small">选择礼貌说法后翻译。</text>
+  <text x="1065" y="620" class="ink body">3. Dr. Smith</text>
+  <text x="1092" y="652" class="muted small">等待回复中。</text>
+</svg>

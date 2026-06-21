@@ -1,0 +1,21 @@
+{
+  "id": "kith-kin-pharmacy-agent",
+  "name": "Kith & Kin Pharmacy Agent",
+  "short_name": "Kith & Kin",
+  "description": "A mobile-first pharmacy interpreting Agent with memory, safety cards, privacy blocking, and family summaries.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7faf7",
+  "theme_color": "#0f766e",
+  "categories": ["health", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

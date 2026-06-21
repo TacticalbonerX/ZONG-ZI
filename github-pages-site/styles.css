@@ -280,6 +280,15 @@ h3 {
   box-shadow: var(--shadow);
 }
 
+.install-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+  min-height: 64px;
+  vertical-align: top;
+}
+
 .google-mark {
   display: grid;
   width: 36px;
@@ -337,6 +346,16 @@ h3 {
 .mini-message.ai,
 .mini-translation {
   background: var(--surface-strong);
+}
+
+.mini-memory {
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  font-weight: 900;
 }
 
 .mini-translation {
@@ -449,7 +468,7 @@ textarea {
 
 .conversation-layout {
   display: grid;
-  grid-template-columns: 245px minmax(0, 1fr) 270px;
+  grid-template-columns: 265px minmax(0, 1fr) 310px;
   gap: 18px;
 }
 
@@ -468,6 +487,42 @@ textarea {
   margin: 0 0 24px;
   padding-left: 22px;
   line-height: 1.55;
+}
+
+.profile-card {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.profile-card p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.memory-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.memory-tags span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  font-size: 0.9rem;
+  font-weight: 900;
 }
 
 .language-row {
@@ -522,6 +577,10 @@ textarea {
   font-weight: 900;
 }
 
+.pharmacist-avatar {
+  background: var(--primary-dark);
+}
+
 .speaker-name {
   margin-bottom: 4px;
   color: var(--muted);
@@ -534,6 +593,17 @@ textarea {
   font-size: clamp(1.35rem, 2vw, 1.7rem);
   font-weight: 900;
   line-height: 1.45;
+}
+
+.agent-alert {
+  padding: 16px 18px;
+  border: 2px solid var(--primary);
+  border-radius: 8px;
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  font-size: 1.12rem;
+  font-weight: 900;
+  line-height: 1.5;
 }
 
 .choice-block {
@@ -589,6 +659,12 @@ textarea {
   font-size: clamp(1.35rem, 2.2vw, 2rem);
   font-weight: 900;
   line-height: 1.35;
+}
+
+.demo-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
 }
 
 .talk-controls {
@@ -662,6 +738,53 @@ textarea {
   color: var(--muted);
 }
 
+.transcript-list {
+  margin-bottom: 18px;
+}
+
+.trace-card {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.trace-card h3 {
+  margin-bottom: 10px;
+}
+
+.trace-list {
+  display: grid;
+  gap: 10px;
+}
+
+.tool-chip {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.tool-chip strong {
+  color: var(--primary-dark);
+}
+
+.tool-chip span {
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.family-summary {
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 8px;
+  background: var(--info-bg);
+  color: var(--ink);
+  font-weight: 800;
+  line-height: 1.55;
+}
+
 @media (max-width: 1080px) {
   .conversation-layout {
     grid-template-columns: 1fr;
@@ -677,6 +800,10 @@ textarea {
   }
 
   .choice-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-controls {
     grid-template-columns: 1fr;
   }
 }
@@ -779,6 +906,12 @@ textarea {
     min-height: 68px;
   }
 
+  .install-btn {
+    width: 100%;
+    margin: 10px 0 0;
+    min-height: 60px;
+  }
+
   .setup-grid {
     padding-bottom: 110px;
   }
@@ -852,6 +985,14 @@ textarea {
     background: var(--surface-strong);
   }
 
+  .profile-card {
+    align-items: flex-start;
+  }
+
+  .memory-tags span {
+    min-height: 38px;
+  }
+
   .speaker-line,
   .choice-block,
   .translation-output {
@@ -887,6 +1028,10 @@ textarea {
 
   .translation-output p:nth-child(2) {
     font-size: 1.35rem;
+  }
+
+  .demo-controls {
+    grid-template-columns: 1fr;
   }
 
   .talk-controls {
